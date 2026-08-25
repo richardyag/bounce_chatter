@@ -1,5 +1,5 @@
 {
-    'name': 'Bounce to Chatter',
+    'name': 'Aviso de rebote',
     'version': '19.0.1.0.0',
     'summary': 'Registra bounces de email en el chatter del documento original',
     'author': 'Guvens Consultora',

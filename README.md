@@ -1,4 +1,4 @@
-# Bounce to Chatter
+# Aviso de rebote (ex "Bounce to Chatter")
 
 ## 1. Introduccion
 
